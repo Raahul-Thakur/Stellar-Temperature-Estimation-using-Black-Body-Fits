@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scipy
+astropy
+astroquery
+requests
+pytest
+tabulate

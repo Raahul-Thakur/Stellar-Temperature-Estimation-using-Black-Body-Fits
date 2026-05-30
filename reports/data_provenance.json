@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-05-30T06:11:34.366442+00:00",
+  "gaia_table": "gaiadr3.gaia_source",
+  "source_mode": "gaia",
+  "adql_query": "\nSELECT TOP 1000\n\n  source_id,\n  ra, dec,\n  phot_g_mean_mag,\n  phot_bp_mean_mag,\n  phot_rp_mean_mag,\n  phot_g_mean_flux,\n  phot_g_mean_flux_error,\n  phot_g_mean_flux_over_error,\n  phot_bp_mean_flux,\n  phot_bp_mean_flux_error,\n  phot_bp_mean_flux_over_error,\n  phot_rp_mean_flux,\n  phot_rp_mean_flux_error,\n  phot_rp_mean_flux_over_error,\n  phot_bp_rp_excess_factor,\n  phot_proc_mode,\n  duplicated_source,\n  ag_gspphot,\n  ebpminrp_gspphot,\n  teff_gspphot\n\nFROM gaiadr3.gaia_source\nWHERE phot_g_mean_mag BETWEEN 5.0 AND 8.0\n  AND \n  phot_bp_mean_mag IS NOT NULL\n  AND phot_rp_mean_mag IS NOT NULL\n  AND phot_g_mean_flux IS NOT NULL\n  AND phot_bp_mean_flux IS NOT NULL\n  AND phot_rp_mean_flux IS NOT NULL\n  AND phot_g_mean_flux_error IS NOT NULL\n  AND phot_bp_mean_flux_error IS NOT NULL\n  AND phot_rp_mean_flux_error IS NOT NULL\n  AND teff_gspphot IS NOT NULL\n\nORDER BY random_index ASC\n",
+  "cache_file": "C:\\Users\\rahul\\Desktop\\Series Work\\Stellar Temperature Estimation using Black Body Fits\\data\\cache\\gaia_archive_c732e97a8a59.csv",
+  "raw_rows": 1000,
+  "clean_rows": 50,
+  "sample_filters": {
+    "sample_size": 50,
+    "gaia_query_top": 1000,
+    "g_mag_range": [
+      5.0,
+      8.0
+    ],
+    "apply_colour_range": true,
+    "bp_rp_range": [
+      0.2,
+      1.5
+    ],
+    "snr_minimum": 50,
+    "phot_proc_mode": 0,
+    "duplicated_source": false,
+    "apply_extinction": true
+  },
+  "passband_source": {
+    "file": "C:\\Users\\rahul\\Desktop\\Series Work\\Stellar Temperature Estimation using Black Body Fits\\data\\GaiaEDR3_passbands.dat",
+    "url": "https://www.cosmos.esa.int/documents/29201/4226701/GaiaEDR3_passbands_zeropoints.zip/b03ab6ac-8b02-9850-7586-7dd7cdbc84c9?version=1.0&t=1607614747661&download=true",
+    "description": "Gaia EDR3/DR3 BP/G/RP passband response curves."
+  },
+  "extinction_correction": {
+    "method": "Band-specific coefficients scaled to Gaia ag_gspphot.",
+    "coefficients": {
+      "BP": 3.374,
+      "G": 2.74,
+      "RP": 2.035
+    }
+  },
+  "monte_carlo_samples": 100
+}

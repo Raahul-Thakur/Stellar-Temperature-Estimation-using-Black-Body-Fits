@@ -1,0 +1,18 @@
+,value
+N stars,50.0
+Mean black-body T [K],6303.668512714497
+Median black-body T [K],5333.9093513110465
+Mean Gaia T [K],5865.747939453125
+Median Gaia T [K],5208.90380859375
+Mean delta_T [K],437.920573261371
+MAE delta_T [K],438.2722687031374
+RMSE delta_T [K],657.3638882078526
+Median |delta_T| [K],146.72551342042152
+Pearson r,0.9931661442513465
+Spearman r,0.9961584633853542
+Median MC T uncertainty [K],101.56433953002382
+Median reduced chi2,0.019200392257294245
+Median fractional fit residual,0.001598971790558239
+Likely bad fits,9.0
+Fits at temperature boundary,0.0
+Extinction-corrected stars,50.0
